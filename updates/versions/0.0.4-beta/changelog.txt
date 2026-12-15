@@ -1,0 +1,41 @@
+> **Updating from 0.0.3-beta (Existing Worlds):**
+> - **Make a backup of your world before updating!**
+
+### Added
+- *(None yet)*
+
+### Changed
+- *(None yet)*
+
+### Fixed
+- **Black Iron Ingot recipe conflict:** changed the Metallurgic Infuser recipe for `Black Iron Ingot` from `Iron Ingot + 20 mB Carbon` (which conflicted with Mekanism's `Enriched Iron` recipe) to `Steel Ingot + 20 mB Carbon`, and updated the quest book descriptions and ProjectE conversion accordingly.
+- **Zinc and Brass EMC values:** added custom EMC values for Zinc Ingot (`256`) and Brass Ingot (`160`), enabling EMC on Brass and on ExtendedAE items that depend on Zinc or Brass.
+
+### Mods
+- Added: *(None)*
+- Removed: *(None)*
+- Updated: Applied Enhancements 1.2.2, Ender IO 8.2.15-beta, HammerLib 21.1.41, LDLib2 2.2.51, MezzConfig 0.7.4, Rechiseled 1.3.0, SuperMartijn642's Core Lib 1.1.28
+
+---
+
+--- Português ---
+
+> **Atualizando da 0.0.3-beta (Mundos Existentes):**
+> - **Faça um backup do seu mundo antes de atualizar!**
+
+### Novidades
+- *(Nenhuma ainda)*
+
+### Balanceamento
+- *(Nenhum ainda)*
+
+### Correções
+- **Conflito na receita do Black Iron Ingot:** alterada a receita do `Black Iron Ingot` no Metallurgic Infuser de `Lingote de Ferro + 20 mB de Carbono` (que conflitava com a receita do `Enriched Iron` do Mekanism) para `Lingote de Aço + 20 mB de Carbono`, atualizando as descrições das quests e a conversão de ProjectE.
+- **EMC para Zinco e Brass:** adicionados valores de EMC para `Zinc Ingot` (`256`) e `Brass Ingot` (`160`), liberando o EMC de Brass e dos itens do ExtendedAE que dependem deles.
+
+### Mods
+- Adicionados: *(Nenhum)*
+- Removidos: *(Nenhum)*
+- Atualizados: Applied Enhancements 1.2.2, Ender IO 8.2.15-beta, HammerLib 21.1.41, LDLib2 2.2.51, MezzConfig 0.7.4, Rechiseled 1.3.0, SuperMartijn642's Core Lib 1.1.28
+
+---

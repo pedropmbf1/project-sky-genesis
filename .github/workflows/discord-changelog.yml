@@ -1,0 +1,57 @@
+# Posta o changelog no Discord quando uma versão nova chega em updates/versions/<v>/changelog.txt.
+# Segredos do repositório (Settings > Secrets and variables > Actions):
+#   DISCORD_BOT_TOKEN   token do bot (Developer Portal > Bot > Reset Token)
+#   DISCORD_CHANNEL_ID  ID do canal de changelog (modo desenvolvedor > clique direito no canal > Copiar ID)
+name: Discord changelog
+
+on:
+  push:
+    branches: [main]
+    paths: ['updates/versions/*/changelog.txt']
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Versão para (re)postar, ex.: 0.0.4-beta'
+        required: true
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Achar versões novas
+        id: find
+        run: |
+          if [ -n "${{ github.event.inputs.version }}" ]; then
+            echo "versions=${{ github.event.inputs.version }}" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          BEFORE="${{ github.event.before }}"
+          if [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then echo "versions=" >> "$GITHUB_OUTPUT"; exit 0; fi  # repo novo: não posta tudo de uma vez
+          V=$(git diff --name-only --diff-filter=A "$BEFORE" "${{ github.sha }}" -- 'updates/versions/*/changelog.txt' \
+              | awk -F/ '{print $3}' | tr '\n' ' ')
+          echo "versions=$V" >> "$GITHUB_OUTPUT"
+
+      - name: Postar no Discord
+        if: steps.find.outputs.versions != ''
+        env:
+          TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          CHANNEL: ${{ secrets.DISCORD_CHANNEL_ID }}
+        run: |
+          for v in ${{ steps.find.outputs.versions }}; do
+            f="updates/versions/$v/changelog.txt"
+            [ -f "$f" ] || { echo "sem $f"; continue; }
+            # embed aceita até 4096 caracteres na descrição
+            body=$(head -c 4000 "$f")
+            [ "$(wc -c < "$f")" -gt 4000 ] && body="$body"$'\n\n…(continua no CurseForge)'
+            jq -n --arg t "Project Sky Genesis $v" --arg d "$body" \
+              --arg u "https://www.curseforge.com/minecraft/modpacks/project-sky-genesis/files" \
+              '{embeds:[{title:$t, url:$u, description:$d, color:5793266}]}' > payload.json
+            curl -sS --fail-with-body -X POST "https://discord.com/api/v10/channels/$CHANNEL/messages" \
+              -H "Authorization: Bot $TOKEN" -H "Content-Type: application/json" \
+              --data @payload.json
+            echo
+          done
