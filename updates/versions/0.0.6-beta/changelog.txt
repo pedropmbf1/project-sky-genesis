@@ -1,0 +1,81 @@
+> **Updating from 0.0.5-beta (Existing Worlds):**
+> - **Make a backup of your world before updating!**
+
+### Added
+- **Questbook, three new Mekanism chapters (66 quests), grouped with the other Mekanism chapters:**
+  - `Mekanism: Generators & Power` (24 quests): the Gas-Burning line up to the Improved Gas Generator, the Large generators, Generator Fusions, Evolved solar, lunar and wind tiers, and the Advanced Generators panels, tablets, cubes and cables.
+  - `Mekanism: More Machines & Gizmos` (22 quests): CNC machines, Presser, Planting Station, Recycler, UU-Matter and Replicators, the Large machines, wireless stations, Gizmo utilities and tools, and the AE2 integration addons.
+  - `Mekanism: Evolved & Extras` (20 quests): Alloyer, Thermalizer and Solidifier, APT and Better Gold, Chemixer, the Naquadah Reactor, reinforced induction, QIO drives and the Tier 8 Creative items.
+- **Questbook, more quests:** `Ludicrite` and `Flux Controller` in Tier 4, and a Welcome quest about switching the book between English and Portuguese.
+- **Naquadah now has a source:** `Raw Naquadah` comes from the Void Miner Mk III and Mk IV, and from the Industrial Foregoing Laser Drill with a `Void Core Mk III`. This unlocks the Naquadah Reactor line.
+- **Recipes for items that had none:** the `Solar Heat Generator` (Tier 4), the Mekanism Extras `Creative Upgrade` (Tier 8), and the Advanced Generators `Creative Energy Tablet`, `Creative Solar Element`, `Creative Solar Panel` and `Big Creative Solar Generator` (Tier 8).
+- **Nitrogen on skyblock:** Bone Meal in the Chemical Oxidizer now gives Nitrogen for Evolved Mekanism.
+
+### Changed
+- **Starting kit:** you now get the Quest Book as soon as you join a new world. The first quest in Welcome rewards 4 torches and 12 bread (replacing the Bone Meal), also in Hardcore Mode.
+- **Questbook, Tier 4 (community suggestions):** a new `Ludicrite` quest sits between `Blutonium` and `Nuclear Core` on Route B and warns that it needs a Fluidizer. `Flux Networks` now asks only for the Flux Plug and Flux Point, which work without the Nuclear Core, and the `Flux Controller` has its own optional quest after it. The Nuclear Core text now calls the turbine part by its in-game name, `Turbine Housing (Reinforced)`.
+- **Questbook, cleaner maps:** the Island, Tier 1 to Tier 8, Ender IO, Mekanism, Mekanism Nuclear, Extreme Reactors, Just Dire Things, Powah, Transmutation and all the Endgame chapters were rearranged so lines no longer cross and quests have more room. The Iron Furnace upgrades now show their arrows. Quest progress is kept.
+- **Questbook, Block Generator picture:** a screenshot of a working generator (water, lava and a chest on top) now appears on the Island chapter map and inside the Block Generator quest.
+- **JEI, tag pages removed:** looking up an item in JEI no longer shows the `Item Tags`, `Block Tags` and `Fluid Tags` tabs. This update replaces your `jei-client.ini`, so other JEI settings you changed go back to the pack's values (bookmarks are kept). To bring the tabs back, turn on `Show Tag Recipes` in the JEI options.
+- **Questbook, compressed blocks:** the Hammer, Compressed Blocks and Compressed Hammer quests now explain how to break compressed blocks: the normal hammer does not crush them, the Compressed Hammer (9 normal hammers) turns them into the next step while keeping the compression, only on 1x and 2x, and how to uncompress them. Quest progress is kept.
+- **Mekanism addon progression (new pack recipes):** blocks and items you already have stay; only the crafting recipes change.
+  - **Tier 3:** Large Heat Generator, Heat and Wind Generator Fusion, Evolved Elite generators, Wireless Charging Station, Improved Portable Teleporter, Quantum Energy Tablet.
+  - **Tier 4:** Large Gas-Burning Generator, the MekMM Large machines, Ambient Gas Collector, Liquid Heater, Evolved Ultimate generators, Spectral Energy Tablet. The Large Nucleosynthesizer and the Wireless Transmission Station need the Nuclear Core.
+  - **Tier 6:** Large Wind Generator and Improved Gas Generator.
+  - **Advanced Generators ladder:** the solar panels (Tier 2 to Tier 7) now need Solar Flux panels and Energy Tablets, and the tablets, Energy Cubes and Universal Cables are gated by tier.
+- **Questbook, text review:** many Portuguese descriptions were rewritten to be clearer and now use the in-game item names. In both languages, the Mekanism solar, tablet, cube and cable quests show the pack recipes and tiers, and the Pillar Core quests now say 12 Pillar Cores instead of 13.
+
+### Fixed
+- **Extreme Reactors Fluidizer could not be crafted:** the Fluidizer Casing, Controller and Solid Injector asked for Yellorium Ingot, which the pack unifies into Mekanism's Uranium Ingot, so there was no way to get Fluid Cyanite or Ludicrite. These recipes now accept Uranium Ingots.
+- **Alloyer shortcut removed:** Evolved Mekanism could make synthetic Crystalline Pink Slime Ingot in the Alloyer, skipping the Ender IO line.
+- **JEI, unused items hidden:** leftover and unused items from Mekanism addons and two example items no longer show up.
+- **AppliedE and AE2 crafting:** large or high-EMC crafting orders with the AELIS planner on no longer fail or get stuck (Applied Enhancements 1.2.3).
+
+### Mods
+- Added: *(None)*
+- Removed: *(None)*
+- Updated: Applied Enhancements 1.2.3, Entangled 1.3.22
+
+---
+
+--- Português ---
+
+> **Atualizando da 0.0.5-beta (Mundos Existentes):**
+> - **Faça um backup do seu mundo antes de atualizar!**
+
+### Novidades
+- **Livro de quests, três capítulos novos do Mekanism (66 quests), agrupados com os outros capítulos do Mekanism:**
+  - `Mekanism: Geradores e Energia` (24 quests): a linha Gas-Burning até o Improved Gas Generator, os geradores Large, as Generator Fusions, os tiers solar, lunar e eólico do Evolved, e os painéis, tablets, cubos e cabos do Advanced Generators.
+  - `Mekanism: Máquinas e Gizmos` (22 quests): máquinas CNC, Presser, Planting Station, Recycler, UU-Matter e Replicators, as máquinas Large, as estações sem fio, utilitários e ferramentas do Gizmo, e os addons de integração com o AE2.
+  - `Mekanism: Evolved e Extras` (20 quests): Alloyer, Thermalizer e Solidifier, APT e Better Gold, Chemixer, o Naquadah Reactor, a indução reforçada, os QIO Drives e os itens Creative do Tier 8.
+- **Livro de quests, mais quests:** `Ludicrite` e `Flux Controller` no Tier 4, e uma quest no Início sobre como trocar o livro entre inglês e português.
+- **Naquadah agora tem fonte:** o `Raw Naquadah` vem do Void Miner Mk III e Mk IV, e da Laser Drill do Industrial Foregoing com um `Void Core Mk III`. Isso libera a linha do Naquadah Reactor.
+- **Receitas para itens que não tinham nenhuma:** o `Solar Heat Generator` (Tier 4), o `Creative Upgrade` do Mekanism Extras (Tier 8), e o `Creative Energy Tablet`, o `Creative Solar Element`, o `Creative Solar Panel` e o `Big Creative Solar Generator` do Advanced Generators (Tier 8).
+- **Nitrogênio no skyblock:** Farinha de Osso no Chemical Oxidizer agora dá o Nitrogênio do Evolved Mekanism.
+
+### Balanceamento
+- **Kit inicial:** agora você recebe o Livro de Quests assim que entra num mundo novo. A primeira quest do capítulo Início dá 4 tochas e 12 pães (no lugar da Farinha de Osso), inclusive no Modo Hardcore.
+- **Livro de quests, Tier 4 (sugestões da comunidade):** uma quest nova, `Ludicrite`, entra entre `Blutonium` e `Nuclear Core` na Rota B e avisa que precisa do Fluidizer. A quest `Flux Networks` agora pede só o Flux Plug e o Flux Point, que funcionam sem o Nuclear Core, e o `Flux Controller` ganhou uma quest própria e opcional depois dele. O texto do Nuclear Core agora chama a peça da turbina pelo nome que aparece no jogo, `Turbine Housing (Reinforced)`.
+- **Livro de quests, mapas organizados:** os capítulos da Ilha, do Tier 1 ao Tier 8, Ender IO, Mekanism, Mekanism Nuclear, Extreme Reactors, Just Dire Things, Powah, Transmutação e todos os capítulos de Endgame foram rearrumados para as linhas não se cruzarem e as quests terem mais espaço. Os upgrades das Iron Furnaces agora mostram as setas. O progresso das quests é mantido.
+- **Livro de quests, imagem do Block Generator:** uma print de um gerador montado (água, lava e um baú em cima) agora aparece no mapa do capítulo da Ilha e dentro da quest do Block Generator.
+- **JEI, abas de tags removidas:** ao consultar um item no JEI não aparecem mais as abas `Item Tags`, `Block Tags` e `Fluid Tags`. Esta atualização substitui o seu `jei-client.ini`, então outras opções do JEI que você mudou voltam para as do pack (os favoritos são mantidos). Para trazer as abas de volta, ligue `Show Tag Recipes` nas opções do JEI.
+- **Livro de quests, blocos comprimidos:** as quests do Martelo, dos Blocos Comprimidos e do Martelo Comprimido agora explicam como quebrar blocos comprimidos: o martelo normal não os quebra, o Martelo Comprimido (9 martelos normais) os transforma na etapa seguinte mantendo a compressão, só em 1x e 2x, e como descomprimir. O progresso das quests é mantido.
+- **Progressão dos addons do Mekanism (receitas novas do pack):** os blocos e itens que você já tem continuam; só as receitas de craft mudam.
+  - **Tier 3:** Large Heat Generator, Heat e Wind Generator Fusion, geradores Elite do Evolved, Wireless Charging Station, Improved Portable Teleporter, Quantum Energy Tablet.
+  - **Tier 4:** Large Gas-Burning Generator, as máquinas Large do MekMM, Ambient Gas Collector, Liquid Heater, geradores Ultimate do Evolved, Spectral Energy Tablet. O Large Nucleosynthesizer e a Wireless Transmission Station pedem o Nuclear Core.
+  - **Tier 6:** Large Wind Generator e Improved Gas Generator.
+  - **Linha do Advanced Generators:** os painéis solares (Tier 2 ao Tier 7) agora pedem painéis do Solar Flux e Energy Tablets, e os tablets, Energy Cubes e Universal Cables são travados por tier.
+- **Livro de quests, revisão de texto:** muitas descrições em português foram reescritas para ficar mais claras e agora usam os nomes dos itens como aparecem no jogo. Nos dois idiomas, as quests de painéis solares, tablets, cubos e cabos do Mekanism mostram as receitas e tiers do pack, e as quests de Pillar Core agora falam em 12 Pillar Cores em vez de 13.
+
+### Correções
+- **Não dava para craftar o Fluidizer do Extreme Reactors:** o Fluidizer Casing, o Controller e o Solid Injector pediam Yellorium Ingot, que o pack unifica no Uranium Ingot do Mekanism, então não havia como obter Fluid Cyanite nem Ludicrite. Essas receitas agora aceitam Uranium Ingots.
+- **Atalho do Alloyer removido:** o Evolved Mekanism fazia o Crystalline Pink Slime Ingot sintético no Alloyer, pulando a linha do Ender IO.
+- **JEI, itens sem uso escondidos:** sobras e itens sem uso dos addons do Mekanism e dois itens de exemplo não aparecem mais.
+- **Autocraft do AppliedE e AE2:** pedidos grandes ou com EMC alto, com o planner AELIS ligado, não falham nem travam mais (Applied Enhancements 1.2.3).
+
+### Mods
+- Adicionados: *(Nenhum)*
+- Removidos: *(Nenhum)*
+- Atualizados: Applied Enhancements 1.2.3, Entangled 1.3.22
+
+---
