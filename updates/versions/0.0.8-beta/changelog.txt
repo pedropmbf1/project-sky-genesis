@@ -1,0 +1,53 @@
+> **Updating from 0.0.7-beta (Existing Worlds):**
+> - **Make a backup of your world before updating!**
+
+### Added
+- **Experimental: shared EMC in FTB Teams parties:** joining a party now also puts you in the owner's TeamProjectE team, so the whole party shares EMC and learned knowledge; leaving the party restores your personal EMC and knowledge. A KubeJS script (`emc_teams.js`) links the two team systems, which are separate in the mods themselves. **Not tested in multiplayer yet:** if EMC does not follow the party, use `/teamper invite <player>` by hand and report it.
+- **Questbook in Spanish from Spain:** players using `Español (España)` used to see the questbook in English, because only the Latin American Spanish variants (Mexico, Argentina, Chile, Ecuador, Uruguay and Venezuela) were translated. Every chapter, quest and reward now has its own version for them. It is not a copy of the Latin American text: vocabulary, tenses and number formats follow how Spain reads (`objeto` instead of `ítem`, `cubo`, `pulsa`, `has completado`, `1.024` and `1,5x`).
+  - The pack's chat messages (difficulty mode, AE2 channels, Discord invite), item hints and crop grade tooltips are also available in Spanish from Spain.
+  - The Welcome quest about the questbook languages now lists it. The Latin American versions keep their own text.
+- **Discord button on the title screen:** a small square button with the Discord icon now sits on the left side of the Changelog button. Click it to open the pack's Discord invite, for help, bug reports and to meet other players.
+
+### Fixed
+- **Compressed blocks looked like Netherite inside sieves:** a compressed Gravel, Sand, Dust and similar block (AllTheCompressed) placed in a sieve showed the dark Netherite Block texture instead of its own. The pack now fixes the texture of the compressed Gravel, Sand, Red Sand, Dust, Soul Sand, Dirt, Netherrack, End Stone, Deepslate, Blackstone and the crushed versions (1x to 9x) shown in sieves.
+- **Questbook, EMC sharing in multiplayer:** the "Playing together" quest said an FTB Teams party shares EMC. It does not: the party shares only the book and its progress. EMC and knowledge are shared by TeamProjectE Reborn, which has its own teams (`/teamper invite <player>`). Both quests now say so, in all languages.
+- **Questbook, large numbers in Latin American Spanish:** the Tier 5 matter quest said `trillones` and the Tier 8 battery quest said `quintillones` for 1.05 trillion EMC and 9.22 quintillion FE. Spanish counts in long scale, so they now read `billones` and `trillones`.
+- **AgriCraft and FTB Ultimine:** the Plant Clipper and the rakes work on fully grown AgriCraft crops again when the Ultimine mod is installed. The pack used a workaround for this (a block tag that kept Ultimine away from AgriCraft crops); AgriCraft 4.0.31 fixes it at the source, so the workaround was removed.
+- **Invalid EMC in a command no longer crashes the game:** a command that set an invalid `stored_emc` component could crash the game (Project Expansion 2.0.3).
+- **Sophisticated Storage:** fixed machines duplicating their contents when storage drops packed, and a missing message when a tier upgrade fails.
+- **Sophisticated Backpacks and Storage:** fixed memory leaks on the client after closing storage screens (Sophisticated Core).
+- **MK3 Condenser:** it used the wrong texture.
+
+### Mods
+- Added: *(None)*
+- Removed: *(None)*
+- Updated: AgriCraft Re-Reloaded 4.0.31, Project Expansion 2.0.3, Sophisticated Storage 1.6.30, Sophisticated Core 1.5.51, Fusion 1.3.18, BaguetteLib 2.0.9
+
+---
+
+--- Português ---
+
+> **Atualizando da 0.0.7-beta (Mundos Existentes):**
+> - **Faça um backup do seu mundo antes de atualizar!**
+
+### Novidades
+- **Questbook em Espanhol da Espanha:** quem jogava em `Español (España)` via o questbook em inglês, porque só as variantes do espanhol latino (México, Argentina, Chile, Equador, Uruguai e Venezuela) estavam traduzidas. Todos os capítulos, quests e recompensas ganharam uma versão própria para essas pessoas. Não é uma cópia do texto latino: vocabulário, tempos verbais e formato dos números seguem o jeito que a Espanha lê (`objeto` em vez de `ítem`, `cubo`, `pulsa`, `has completado`, `1.024` e `1,5x`).
+  - As mensagens do pack no chat (modo de dificuldade, canais do AE2, convite do Discord), as dicas de itens e o grau das plantações também existem em espanhol da Espanha.
+  - A quest do Welcome sobre os idiomas do questbook agora cita o idioma. As versões em espanhol latino mantêm o texto delas.
+- **Botão do Discord na tela inicial:** um botão quadrado com o ícone do Discord agora fica na lateral esquerda do botão Changelog. Clique para abrir o convite do Discord do pack, para pedir ajuda, reportar bugs e conhecer outros jogadores.
+
+### Correções
+- **Blocos comprimidos pareciam Netherite dentro da peneira:** um bloco comprimido de Gravel, Sand, Dust e similares (AllTheCompressed) colocado numa peneira mostrava a textura escura do Bloco de Netherite em vez da sua própria. O pack agora corrige a textura do Gravel, Sand, Red Sand, Dust, Soul Sand, Dirt, Netherrack, End Stone, Deepslate, Blackstone comprimidos e das versões esmagadas (1x a 9x) mostradas nas peneiras.
+- **Questbook, números grandes em espanhol latino:** a quest de matter do Tier 5 dizia `trillones` e a da bateria do Tier 8 dizia `quintillones` para 1,05 trilhão de EMC e 9,22 quintilhões de FE. O espanhol usa a escala longa, então agora lê-se `billones` e `trillones`.
+- **AgriCraft e FTB Ultimine:** o Plant Clipper e as rakes voltam a funcionar em plantações maduras do AgriCraft com o Ultimine instalado. O pack usava um contorno para isso (uma tag de bloco que mantinha o Ultimine longe das culturas do AgriCraft); o AgriCraft 4.0.31 corrige na origem, então o contorno foi removido.
+- **EMC inválido em comando não derruba mais o jogo:** um comando com o componente `stored_emc` inválido podia travar o jogo (Project Expansion 2.0.3).
+- **Sophisticated Storage:** corrigida a duplicação de conteúdo das máquinas quando o storage dropa empacotado e a mensagem que faltava quando um upgrade de tier falha.
+- **Sophisticated Backpacks e Storage:** corrigidos vazamentos de memória no cliente ao fechar telas de storage (Sophisticated Core).
+- **MK3 Condenser:** usava a textura errada.
+
+### Mods
+- Adicionados: *(Nenhum)*
+- Removidos: *(Nenhum)*
+- Atualizados: AgriCraft Re-Reloaded 4.0.31, Project Expansion 2.0.3, Sophisticated Storage 1.6.30, Sophisticated Core 1.5.51, Fusion 1.3.18, BaguetteLib 2.0.9
+
+---
