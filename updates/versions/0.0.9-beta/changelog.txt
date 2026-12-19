@@ -1,0 +1,18 @@
+> **Updating from 0.0.8-beta (Existing Worlds):**
+> - **Make a backup of your world before updating!**
+
+### Changed
+- **Questbook cleanup (Logistics):** three hidden quests, left over from a mod that never joined the pack, were removed from the Logistics chapter. They were never visible. As a side effect, the **Compact Machines** quest moved to a new internal slot: if you had completed it, it may show as not done again. It completes on its own when you hold the item, and its reward may be given a second time.
+- **Block Generator tiers now build on each other:** every tier past Stone is crafted around the previous one, with a part that follows the pack's progression. Copper: 6 Copper Ingots + 2 Glass. Iron: 4 Iron Ingots + 2 Glass + 2 Pistons. Gold: 4 Gold Ingots + 2 Glass + 2 Hoppers. Emerald: 4 Emeralds + 2 Fused Quartz + 2 Basic Capacitors. Diamond: 4 Diamonds + 2 Fused Quartz + 2 Advanced Control Circuits. Netherite: 4 Netherite Ingots + 2 Fused Quartz + 2 Elite Control Circuits. Generators you already placed keep working.
+- **EMC Research Station, Industrial Foregoing frames:** the Simple, Advanced and Supreme Machine Frames had no EMC, because the Dissolution Chamber recipes are invisible to ProjectE. They can now be researched: Simple (12,288 EMC) and Advanced (32,768 EMC) on the base station with Alchemical Coal, Supreme (131,072 EMC) with the MK II upgrade and Mobius Fuel. The quest now counts 30 researches. (Community suggestion.)
+
+### Fixed
+- **Block Generator used up the water when making Stone:** the mod's own Stone recipe consumed the water source each time. The pack's recipe no longer does, so Stone works like every other block. Obsidian still uses up the lava, on purpose. (Community report.)
+- **Questbook, Block Generator:** the quest only showed the generator next to water and lava blocks. It now says that a tank (like the Ender IO Tank) holding the liquid, placed next to the generator, works too. Available in every language. (Community suggestion.)
+- **Uranium Block heat source:** the Crucible and Powah heat sources asked for the All The Ores Uranium Block, which cannot be crafted in the pack (Almost Unified turns it into the Mekanism one). They now use the **Mekanism Uranium Block** (9 Uranium Ingots), so the first step of the Crucible and Thermo Generator heat scale can actually be built.
+- **Masterful Machinery energy (Void Miner, Exotic Condenser, Chaos Simulator, EMC Singularity Reactor):** every machine recipe asked for its whole energy cost on every tick, instead of spreading it over the recipe time. The Void Crystal showed 260,000,000 FE/t and could never run. Recipes now draw the intended rate: Void Crystal 1M FE/t for 13 seconds (260M FE in total), Void Miner Mk I to IV 100k / 400k / 2M / 10M FE/t, Exotic Matter 1M FE/t, Chaos Lattice 10M FE/t, EMC Singularity Core 50M FE/t. One energy port of the machine's tier is enough. (Community report.)
+
+### Mods
+- Added: *(None)*
+- Removed: *(None)*
+- Updated: Almost Unified 1.5.0, FTB Quests 2101.1.42, HammerLib 21.1.43, Item Collectors 1.1.13, MezzConfig 0.7.5, OmniSequence: Transfinite 21.3.1.3, SuperMartijn642's Core Lib 1.1.29

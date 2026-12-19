@@ -80,6 +80,16 @@
         }
       },
       "updateType": "minor_breaking"
+    },
+    {
+      "id": "0.0.9-beta",
+      "releasedAt": 1797630802749,
+      "promotions": {
+        "downloads": {
+          "curseforge": "https://www.curseforge.com/minecraft/modpacks/project-sky-genesis/files"
+        }
+      },
+      "updateType": "minor_breaking"
     }
   ]
 }
