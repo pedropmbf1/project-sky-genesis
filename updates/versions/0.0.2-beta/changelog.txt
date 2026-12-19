@@ -6,7 +6,7 @@
 > - **Quests & Progression:** Tier 1–8 recipes and the quest book were expanded (702 quests). Existing machines and items keep working, though some earlier chapters may show newly added quests.
 
 ### Added
-- **PSG Core (pack core mod):**
+- **PSG Core 0.2.0 (pack core mod):**
   - AgriCraft genetics now live directly on the original Mystical Agriculture seed item (no separate AgriCraft seed for the same crop — crop sticks, farmland, Seed Analyzer and Seed Bag all use the same seed). Adds the **Gene Sequencer**, which spends FE to grade Mystical Agriculture seeds from 1 to 10 (1x to 128x essence on farmland and in Botany Pots), plus built-in Botany Pots recipes for Mystical Agriculture seeds.
   - **EMC Research Station** and **Research Upgrades (MK II–IV):** spend FE and alchemical catalysts to permanently research and unlock EMC for gated pack items per world, with a dedicated **EMC Research** JEI category (27 unlockable researches from T1 to T7; also works early in Casual Mode).
   - Hides orphan AgriCraft seeds whose items do not exist in the pack (`titanium`, `chrome`, `mithril`, `tungsten`) from the Creative Tab and JEI.
@@ -19,6 +19,7 @@
   - Gated `Data Center` (T4, Nuclear Core) and Extra HNN `Simulator Modeling` (T6, Exotic Alloy Ingot).
 - **Allthemodium smithing templates:** added T6–T7 crafting routes for the first copy of Allthemodium, Vibranium and Unobtainium Upgrade Smithing Templates, and replaced unreachable `Ancient Stone` in Vibranium template duplication with `Polished Blackstone`.
 - **Exploration gates:** added light Tier 3 gates to `End Cake` and `Explorer's Compass`.
+- **Botany Trees:** saplings and trees can now be grown inside Botany Pots / Power Pots.
 - **Squat Grow:** crouch repeatedly to speed up crops, saplings, sugar cane and more. On AgriCraft crop sticks, resource plants and Mystical Agriculture seeds do not react to crouching: use a watering can.
 - **Quest book:** new chapter "Pots and Generators" (Farming group) showing every pot type, its speed and drops, and which block to put under the Block Generator.
 - **Ex Deorum watering cans** now work on AgriCraft crop sticks.
@@ -26,7 +27,7 @@
 - **Unpacking recipes:** clay, glowstone, snow, quartz, amethyst, dripstone, honeycomb, bricks, nether bricks, white wool, melon, nether wart, packed ice and blue ice blocks can be turned back into their items.
 
 ### Changed
-- **Haven Cobblestone Generators** were replaced by **Cobblegen Galore**: water and lava on the sides, the block underneath picks the output, and JEI lists every recipe (including pack recipes for Soul Sand, Soul Soil, Cobbled Deepslate and Basalt). Generators already placed in a world disappear.
+- **Haven Cobblestone Generators** were replaced by **Cobblegen Galore**: water and lava on the sides, the block underneath picks the output, and JEI lists every recipe (including pack recipes for Soul Sand, Soul Soil, Cobbled Deepslate and Basalt).
 - **Power Pots** are now stronger than the Mega Botany Pot from tier I: speed/drops 12x/5x, 16x/6x, 20x/8x, 24x/12x (tier V stays 32x/16x).
 - Getting pebbles from dirt or grass now requires crouching while you right-click.
 - Soul Sand and Soul Soil are now worth 1 EMC (was 49), since they can be generated for free.
@@ -45,95 +46,14 @@
   - **Quest book (702 quests):** expanded Tiers 1–8 and mod chapters with all new chains, AgriCraft genetics, Gene Sequencer, EMC Research Station, AppliedE, PackagedAuto, GeOre and updated recipes in EN/PT-BR.
 
 ### Fixed
-- Seeds whose material cannot be obtained in this pack are disabled and no longer show up in JEI (Rubber, Saltpeter, Apatite, Copper Alloy, Yellorium, Neutronium, Awakened Draconium).
-- The Extreme Reactors fuel quest asked for Yellorium, which is merged into Uranium: it now asks for Uranium, and quest rewards give the same ingot.
-- Quest texts now say Uranium only comes from sieving Crushed Deepslate.
-- Botany Pot tier upgrade items now ask for the same Mystical Agriculture ingots as the pots, instead of skipping that step.
-- Sky Alloy Casing quests no longer require Energized Steel or Conductive Alloy, which the recipe does not use.
-- The seed grade quest no longer says essence farmlands boost Botany Pots.
-- Quest book: Portuguese descriptions that were outdated or still in English have been rewritten, and texts missing in English were added.
-- Route hints, game mode messages, AE2 channel messages and graded seed tooltips now follow your game language.
-- The Infusion Altar quest now says it needs a redstone pulse.
 - **Sieve drop tables:** fixed a tag-timing bug that dropped all modded ore chunks (Osmium, Tin, Lead, Zinc, Aluminum, Silver, Nickel, Uranium, Platinum, Iridium) from Ex Deorum sieves; removed 5 unused ore chunks with no ingots in the pack and added Fluorite, Prosperity Shards, Sulfur, Sugar Cane and Cocoa Beans.
-- **Quests:** the Island Wooden Crucible quest now accepts any wooden crucible from Ex Deorum or Ex Compressum; the Tier 1 Mechanical Sieve quest now covers Ex Deorum (`Mechanical Sieve`) and Ex Compressum (`Auto Sieve` and `Auto Heavy Sieve`); the HNN Pillar Core now properly uses `Neural Fragment`.
 - **Compact Machines:** built-in room templates (`basic_templates`: Tiny through Colossal + Soaryn/Farming) and their recipes are now loaded automatically on every new world, removing the "No Room Templates are registered" chat warning.
 - **Extended Crafting Compressor:** fixed the `Compressed EMC Singularity` recipe schema for 1.21.1 (`0 failed recipes` on reload).
 - **Custom textures:** upgraded all 12 new Tier 1–6 intermediate items plus `Charged Logic Matrix` and the 3 Silicon Wafers (`Blank`, `Etched Logic`, `Resonant Isotope`) to unique 32×32 pixel-art icons.
+- Disabled seeds whose material cannot be obtained in this pack (Rubber, Saltpeter, Apatite, Copper Alloy, Yellorium, Neutronium, Awakened Draconium).
+- Fixed Extreme Reactors fuel quest (Yellorium → Uranium), Botany Pot tier upgrade gating, Sky Alloy Casing quests, Infusion Altar redstone hint, Wooden Crucible & Mechanical Sieve quests, HNN Pillar Core (`Neural Fragment`), and EN/PT-BR localization.
 
 ### Mods
-- Added: Botany Trees 21.1.7, Cobblegen Galore 0.2.9, Explorer's Compass 3.4.0, Nullscape 1.2.14, PSG Core 0.2.0, Squat Grow 21.1.4, YUNG's API 5.1.9, YUNG's Better End Island 3.1.2, YUNG's Better Nether Fortresses 3.1.5
-- Removed: Haven Cobblestone Generators
-- Updated: Cloth Config API 15.0.166, Extreme Sound Muffler 4.07, FancyMenu 3.11.2, LDLib2 2.2.50, Mekanism Advanced Generators 2.3.3, OmniSequence: Transfinite 21.3.1.2, Project Expansion 2.0.2, Sophisticated Backpacks 3.26.27, Sophisticated Storage 1.6.28
-
----
-
---- Português ---
-
-> **Atualizando da 0.0.1-beta (Mundos Existentes):**
-> - **Faça um backup do seu mundo antes de atualizar!**
-> - **Geradores de Cobblestone:** o *Haven Cobblestone Generators* foi substituído pelo *Cobblegen Galore*. Geradores antigos colocados no mundo vão sumir — substitua pelo Block Generator do Cobblegen Galore (água e lava dos lados, bloco desejado embaixo).
-> - **Nether e The End:** as estruturas novas (Bastions, YUNG's Better Nether Fortresses) e as ilhas completas do End (Nullscape, End Cities, YUNG's Better End Island) só geram em **chunks ainda não explorados**. Se você já entrou no Nether ou no End e quiser regenerá-los do zero, feche o jogo e apague as pastas `saves/<SeuMundo>/DIM-1` (Nether) e/ou `DIM1` (End) — sua ilha no Overworld não é afetada.
-> - **Sementes do AgriCraft / Mystical:** itens `agricraft:seed` antigos continuam funcionando nos crop sticks e no Gene Sequencer; ao colher, passam a voltar como a semente original do Mystical com os genes preservados.
-> - **Quests e Progressão:** as cadeias dos Tiers 1–8 e o livro de quests foram expandidos (702 quests). Suas máquinas e itens existentes continuam funcionando normalmente, mas capítulos antigos podem exibir quests novas.
-
-### Novidades
-- **PSG Core (mod core do pack):**
-  - Os genes do AgriCraft agora ficam direto no item de semente original do Mystical Agriculture (sem semente separada do AgriCraft para a mesma planta — crop sticks, farmland, Seed Analyzer e Seed Bag usam a mesma semente). Adiciona o **Sequenciador Genético**, que gasta FE para dar grau de 1 a 10 às sementes do Mystical Agriculture (1x a 128x essência na farmland e nos Botany Pots), além de receitas de Botany Pots integradas para as sementes do Mystical.
-  - **Estação de Pesquisa de EMC** e **Upgrades de Pesquisa (MK II–IV):** gaste FE e catalisadores alquímicos para pesquisar e desbloquear EMC permanente por mundo para os itens de gate do pack, com categoria própria **Pesquisa de EMC** no JEI (27 pesquisas de T1 a T7; também funciona cedo no Modo Casual).
-  - Esconde da aba criativa e do JEI as sementes órfãs do AgriCraft cujos itens não existem no pack (`titanium`, `chrome`, `mithril`, `tungsten`).
-- **Dimensões e Worldgen (Nether e End):**
-  - **Nether:** continua sendo void skyblock, mas agora gera Fortalezas (com YUNG's Better Nether Fortresses), Bastions, Fósseis do Nether e Portais em Ruínas para explorar de Jetpack, além de uma plataforma segura de chegada em volta do portal (`to_nether.nbt`).
-  - **The End:** geração completa do End habilitada (ilha principal do Dragão com YUNG's Better End Island, ilhas externas com Nullscape, End Cities com Shulkers e Chaos Islands do Draconic Evolution). Minérios de Unobtainium, Draconium no End, Cometas do End e minérios do Mystical no Nether/End foram desativados no worldgen para preservar a progressão de T6–T7.
-- **Integração Hostile Neural Networks e Extra HNN:**
-  - O modelo do **Ender Dragon** agora também fabrica `Dragon Heart` (Draconic Evolution) e `Dragon Scale` (Mystical Agradditions); o modelo do **Wither** agora fabrica `Withering Soul` e gera `Nether Prediction`. Ambos atingem o tier **Basic** com **1 morte** usando o Deep Learner.
-  - Adicionada receita de crafting para o Data Model do **Warden** (Basic) usando `Echo Shard` e `Sculk Shrieker` da peneira.
-  - Travados o `Data Center` (T4, Nuclear Core) e o `Simulator Modeling` do Extra HNN (T6, Exotic Alloy Ingot).
-- **Templates de smithing do Allthemodium:** adicionadas receitas iniciais (T6–T7) para a primeira cópia dos templates de Allthemodium, Vibranium e Unobtainium, e trocada a `Ancient Stone` (inacessível) por `Polished Blackstone` na duplicação do template de Vibranium.
-- **Gates de exploração:** gate leve no T3 para o `End Cake` e para a `Explorer's Compass`.
-- **Squat Grow:** agache várias vezes para acelerar plantações, mudas, cana e outras. Nos crop sticks do AgriCraft, as plantas de recurso e as sementes do Mystical Agriculture não reagem ao agachar: use um regador.
-- **Livro de quests:** capítulo novo "Vasos e Geradores" (grupo Fazendas), com todos os tipos de vaso, velocidade e drops de cada um, e qual bloco colocar embaixo do Gerador de Blocos.
-- **Regadores do Ex Deorum** agora funcionam nos crop sticks do AgriCraft.
-- **Atalhos direto da tora:** 2 toras → 16 gravetos, 8 toras → 4 baús, 3 toras → 16 tigelas, 7 toras → 24 escadas de mão, 8 carvões + 1 tora → 32 tochas, 5 ferros + 2 toras → 1 funil.
-- **Desfazer blocos:** argila, glowstone, neve, quartzo, ametista, dripstone, favo, tijolos, tijolos do Nether, lã branca, melancia, fungo do Nether, gelo compactado e gelo azul voltam a ser itens.
-
-### Balanceamento
-- Os **Haven Cobblestone Generators** foram trocados pelo **Cobblegen Galore**: água e lava dos lados, o bloco embaixo escolhe a saída, e o JEI mostra todas as receitas (incluindo receitas do pack para Soul Sand, Soul Soil, Cobbled Deepslate e Basalt). Geradores já colocados no mundo somem.
-- Os **Power Pots** agora passam o vaso Mega desde o nível I: velocidade/drops 12x/5x, 16x/6x, 20x/8x, 24x/12x (o V continua 32x/16x).
-- Para tirar pebbles da terra ou da grama agora é preciso clicar agachado.
-- Soul Sand e Soul Soil passam de 49 para 1 EMC, porque agora podem ser gerados de graça.
-- Sementes do Mystical Agriculture e do AgriCraft não têm mais EMC: as plantações as copiam de graça, o que virava EMC infinito.
-- Transmutar pelo AE2 com o AppliedE agora gasta 4x mais energia AE.
-- Rebalanceados os painéis solares de **Neutronium** e **Infinity** do Solar Flux (receitas 7x7 e 9x9 na Extreme Crafting escaladas pela escada de geração).
-- **Reformulação das cadeias de máquinas dos Tiers 1–8 (escala +30%):**
-  - Adicionados 12 novos componentes intermediários feitos nas máquinas de Ender IO, Powah, Mekanism, Mystical Agriculture, Industrial Foregoing, AE2 e Extended Crafting (`Sky Alloy Plate`, `Energized Capacitor Core`, `Enriched Circuit Substrate`, `Reinforced Conductant`, `Prudentium Processor Core`, `Silicon Wafer Frame`, `Spatial Logic Bus`, `Fissile Containment Shell`, `Neural Resonance Bus`, `Alchemical Conduit`, `Compressed EMC Singularity`, `Void Stabilizer`).
-  - **Tier 1 (`Sky Alloy Casing`):** agora passa por SAG Mill (Photovoltaic Composite), Alloy Smelter e Energizing Orb.
-  - **Tier 2 (`Industrial Circuit Board`):** cadeia completa de Mekanism + Infusion Altar do Mystical (Metallurgic Infuser, Enrichment Chamber, Crusher, Electrolytic Separator, PRC com Etileno/HDPE e Basic Energy Cube).
-  - **Tier 3 (`Automation Core`):** usa AE2 Inscriber (Componente 16k), Crafting Units e Dissolution Chamber do Industrial Foregoing com Pink Slime.
-  - **Tier 4 (`Nuclear Core` e `EMC Resonator Core`):** Rota B do Extreme Reactors equilibrada (Ludicrite + Turbine Casing), integração real de HNN (Nether Predictions) e Flux Networks na mesa 5x5 do Extended Crafting com circuitos Evolved Mekanism / Mekanism Extras.
-  - **Tier 5 (`Rift Core`) e Tier 6 (`Exotic Core`):** integração de Project Expansion (Magenta Matter), Quantum Compressor do Extended Crafting (`Compressed EMC Singularity`) e Ether Gas (`Void Stabilizer`).
-  - **Solar Flux (Painéis I–VIII):** escada completa de receitas customizadas acompanhando os componentes de cada tier.
-  - Custos de FE, fluidos, antimatéria e tempo de processamento escalados em ~30% em todos os tiers (T1–T8).
-  - **Livro de quests (702 quests):** capítulos T1–T8 e capítulos dos mods atualizados com todas as novas cadeias, genética do AgriCraft, Sequenciador Genético, Estação de Pesquisa de EMC, AppliedE, PackagedAuto e GeOre em EN e PT-BR.
-
-### Correções
-- Sementes cujo material não existe neste pack foram desativadas e saem do JEI (Borracha, Salitre, Apatita, Liga de Cobre, Yellorium, Neutronium, Awakened Draconium).
-- A quest de combustível do Extreme Reactors pedia Yellorium, que é unificado com o Urânio: agora pede Urânio, e as recompensas dão o mesmo lingote.
-- Os textos das quests agora dizem que o Urânio só sai peneirando Crushed Deepslate.
-- Os itens de upgrade dos Botany Pots agora pedem os mesmos lingotes do Mystical Agriculture que os vasos, em vez de pular essa etapa.
-- As quests do Sky Alloy Casing não exigem mais Energized Steel nem liga condutora, que a receita não usa.
-- A quest de grau das sementes não diz mais que as farmlands de essência aumentam a produção nos vasos.
-- Questbook: descrições em português desatualizadas ou em inglês foram reescritas, e os textos que faltavam em inglês foram adicionados.
-- Pistas de rota, mensagens dos modos de jogo e dos canais do AE2 e o grau das sementes agora seguem o idioma do jogo.
-- A quest do Infusion Altar avisa que é preciso um pulso de redstone.
-- **Tabelas das peneiras (Ex Deorum):** corrigido um bug de carregamento de tags que removia todos os fragmentos de minérios de mods (Osmium, Estanho, Chumbo, Zinco, Alumínio, Prata, Níquel, Urânio, Platina e Irídio); removidos 5 fragmentos sem uso no pack e adicionados Fluorite, Prosperity Shard, Enxofre, Cana-de-açúcar e Cacau.
-- **Quests:** a quest do Crucible de Madeira na Ilha agora aceita qualquer crucible de madeira do Ex Deorum ou Ex Compressum; a quest de Mechanical Sieve do Tier 1 agora cobre Ex Deorum (`Mechanical Sieve`) e Ex Compressum (`Auto Sieve` e `Auto Heavy Sieve`); o Pillar Core do HNN agora usa corretamente `Neural Fragment`.
-- **Compact Machines:** os templates de sala padrão (`basic_templates`: Tiny até Colossal + Soaryn/Farming) e suas receitas agora carregam automaticamente em todo mundo novo, removendo o aviso vermelho no chat.
-- **Extended Crafting Compressor:** corrigido o schema da receita da `Compressed EMC Singularity` para 1.21.1 (`0 failed recipes`).
-- **Texturas customizadas:** atualizados todos os 12 novos intermediários de T1–T6, além da `Charged Logic Matrix` e dos 3 Wafers de Silício (`Blank`, `Etched Logic`, `Resonant Isotope`), para ícones únicos 32×32 em pixel art.
-
-### Mods
-- Adicionados: Botany Trees 21.1.7, Cobblegen Galore 0.2.9, Explorer's Compass 3.4.0, Nullscape 1.2.14, PSG Core 0.2.0, Squat Grow 21.1.4, YUNG's API 5.1.9, YUNG's Better End Island 3.1.2, YUNG's Better Nether Fortresses 3.1.5
-- Removido: Haven Cobblestone Generators
-- Atualizados: Cloth Config API 15.0.166, Extreme Sound Muffler 4.07, FancyMenu 3.11.2, LDLib2 2.2.50, Mekanism Advanced Generators 2.3.3, OmniSequence: Transfinite 21.3.1.2, Project Expansion 2.0.2, Sophisticated Backpacks 3.26.27, Sophisticated Storage 1.6.28
-
----
+- **Added:** Botany Trees 21.1.7, Cobblegen Galore 0.2.9, Explorer's Compass 3.4.0, Nullscape 1.2.14, PSG Core 0.2.0, Squat Grow 21.1.4, YUNG's API 5.1.9, YUNG's Better End Island 3.1.2, YUNG's Better Nether Fortresses 3.1.5
+- **Removed:** Haven Cobblestone Generators
+- **Updated:** Cloth Config API 15.0.166, Extreme Sound Muffler 4.07, FancyMenu 3.11.2, LDLib2 2.2.50, Mekanism Advanced Generators 2.3.3, OmniSequence: Transfinite 21.3.1.2, Project Expansion 2.0.2, Sophisticated Backpacks 3.26.27, Sophisticated Storage 1.6.28
