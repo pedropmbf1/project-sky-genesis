@@ -1,0 +1,18 @@
+> **Updating from 0.0.9-beta (Existing Worlds):**
+> - **Make a backup of your world before updating!**
+
+### Changed
+- **Tungsten can now be farmed (for Neo ECO AE):** until now it only came from the ore in the End. Three new sources:
+  - **Mystical Agriculture Tungsten Seeds** (tier 5, like Platinum). Craft them with Tungsten Ingots like any other resource seed. 8 Tungsten Essence makes 2 Tungsten Ingots. They work with the AgriCraft genetics and in Botany Pots, like the other seeds.
+  - **GeOre Budding Tungsten**, crafted on the Extended Crafting table like the other GeOre metals (Tungsten Blocks + Void Crystals). Tungsten Shards smelt into ingots, and give 2 Tungsten Dust in the Mekanism Enrichment Chamber and 1-2 in the Ender IO SAG Mill.
+  - **Void Miner Mk III and Mk IV** can now roll Raw Tungsten Ore.
+  (Community suggestion.)
+
+### Fixed
+- **Digital Miner crashed the game with 16 or more Speed Upgrades:** a bug in Mekanism Tweaks Neo crashed the game as soon as the miner went past one block per tick. The timer was saved in the miner, so the world kept crashing even after the upgrades were taken out. PSG Core now fixes it, and miners that were already stuck work again after the update. The Digital Miner now takes at most **32 Speed Upgrades** (about 126 blocks per tick). Energy Upgrades still go up to 64, so you can still bring the energy cost down. A miner that already has more than 32 Speed Upgrades keeps them, but runs at the 32-upgrade speed. (Community report.)
+- **Game crashed when using FTB Ultimine on empty AgriCraft crop sticks:** looking at or breaking empty crop sticks while holding the Ultimine key crashed the server thread with a `NullPointerException` in `AgriCrop.isFullyGrown()` because `getGrowthStage()` is `null` when no plant is planted. PSG Core now guards `isFullyGrown()`, `getGrowthPercent()`, and `canBeHarvested()` against a `null` growth stage. (Community report.)
+
+### Mods
+- Added: *(None)*
+- Removed: *(None)*
+- Updated: Applied Enhancements 1.2.4, HammerLib 21.1.44, LDLib2 2.2.52, MezzConfig 0.7.6, PSG Core 0.0.5, Sophisticated Core 1.5.52, Sophisticated Storage 1.6.31, SuperMartijn642's Core Lib 1.1.29.1
