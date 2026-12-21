@@ -1,0 +1,21 @@
+> **Updating from 0.0.10-beta (Existing Worlds):**
+> - **Make a backup of your world before updating!**
+
+### Added
+- **Snowball recipe in the Mekanism Chemical Crystallizer:** `250 mB` of **Steam** (`mekanism:steam`, e.g., from Water in a Rotary Condensentrator) now crystallizes into **1 Snowball** (1 bucket of Water = 4 Snowballs / 1 Snow Block). Provides an earlier, automatable alternative in T2 to Hostile Neural Networks and AE2. (Community suggestion.)
+- **Aquifer Pump (Masterful Machinery, T4+):** a 5x5x4 multiblock that turns power into Water for big Fission Reactors, boilers and turbines. A water-cooled reactor needs about 20,000 mB/t of Water per 1 mB/t of fuel, and a fully upgraded Electric Pump gives only ~1,000 mB/t. The fluid tank in the center sets the Mk: **Mk I** (Ultimate Fluid Tank) 100,000 mB/t, **Mk II** (Absolute Fluid Tank) 500,000 mB/t, **Mk III** (Supreme Fluid Tank) 2,000,000 mB/t. Its **Water Port** pushes into the block it touches (a Fission Reactor Port, a Dynamic Tank or a pipe). New quest in **Mekanism: Nuclear**. (Community feedback.)
+- **Energy Port T4 (50k FE/t):** a cheaper Masterful Machinery energy port for the Aquifer Pump Mk I.
+- **Tool Belt:** a belt with tool slots and a radial menu on a hotkey, so you can swap between the Mekanism Configurator, the Flux Networks Configurator, a watering can and other tools with one key press. (Community suggestion.)
+- **Polymorphic Energistics:** Polymorph's recipe selector now works inside AE2, in the Crafting Terminal and when encoding patterns, so you can pick the output when two recipes share the same pattern. (Community suggestion.)
+
+### Changed
+- **Chaos Simulator yields 9 Small Chaos Fragments per Antimatter Pellet (was 2):** one pellet costs 1,000 buckets of Polonium and 400B FE, and a Chaotic Core needed about 220 of them, far beyond every other T7/T8 component. It now needs about 61. The Antimatter Pellet quest also has a new tip on how to scale pellet production. (Community feedback.)
+
+### Fixed
+- **PSG Core 0.0.5 was missing from 0.0.10-beta:** that release still shipped PSG Core 0.0.4, so the fixes listed in the 0.0.10-beta changelog (Digital Miner crash with 16+ Speed Upgrades, 32 Speed Upgrade cap, and the FTB Ultimine crash on empty AgriCraft crop sticks) only take effect now. Worlds stuck by the Digital Miner crash load again after this update.
+- **AE2 channel mode reset to 4x after updating the pack:** the mode picked in the Welcome chapter was stored only in `config/ae2-common.toml`, which every pack update overwrites. The world now remembers the chosen mode and re-applies it each time it loads. This only covers picks made from this version on: a world that picked its mode earlier goes back to 4x after this update, and can set it again with `/ae2 channelmode <mode>` (cheats on). (Community report.)
+- **Client settings reset on every update, and Jade turned itself off:** each release shipped its own copies of the client configs (Jade, SFM, JEI, FTB Chunks, Sodium video settings and others), so updating overwrote yours, and the shipped Jade config had its overlay turned off. These files are now only installed when they don't exist yet, so your settings stay as you left them. This update replaces the Jade config one last time, to turn Jade back on. (Community report.)
+
+### Mods
+- Added: Polymorphic Energistics 0.4.1, Tool Belt 2.2.10
+- Updated: PSG Core 0.0.5, Neo ECO AE Extension 21.3.2
