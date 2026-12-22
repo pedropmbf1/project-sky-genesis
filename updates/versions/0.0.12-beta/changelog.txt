@@ -1,0 +1,38 @@
+> **Updating from 0.0.11-beta (Existing Worlds):**
+> - **Make a backup of your world before updating!**
+> - **Your EMC income will drop** if you use Project Expansion Collectors with Relays (see *EMC rebalance*). Machines you already built stay in your world and keep working; only new ones follow the new recipes.
+> - Items you already researched in the EMC Research Station keep their old EMC value.
+
+### New: Solar Lenses and Power Flowers
+- **Power Flowers are back**, from Basic to Yellow. Orange to Final are reserved for future tiers.
+- **Solar Lenses (Mk I to IV):** every coloured Collector, Relay, EMC Link and Power Flower now needs a lens of its tier. Tier 5: Dark and Red. Tier 6: Magenta to Violet. Tier 7: Blue to Green. Tier 8: Lime onwards. ProjectE's MK2 and MK3 Collectors and Relays use Mk I.
+- Lenses start as a small line (Ender IO, Industrial Foregoing, Powah), gain a Mekanism step in Tier 6 and can be fully automated. Each tier makes the previous lenses about 5x cheaper or more.
+- **Solar Forge:** a new 7x7x7 multiblock (Tier 7, upgraded in Tier 8) that makes lenses in batches.
+- **Ianthium** can now be obtained from the Void Miner Mk III and the Laser Drill, so Project Expansion's EMC Storages are craftable.
+- 6 new quests in the Transmutation chapter.
+
+### EMC rebalance
+- **Relay bonus fixed:** a Collector next to a Relay made 6x its normal EMC. It now makes 1.25x.
+- **Collectors stop upgrading fuel at Alchemical Coal.** Mobius Fuel onwards needs the Philosopher's Stone. This closes a shortcut to Dark Matter and the EMC Research Station in Tier 3.
+- **Condensers by tier:** MK1 needs a Nuclear Core (Tier 4), MK2 needs Exotic Alloy (Tier 6), MK3 needs an Exotic Core (Tier 7).
+- **EMC Module** (AppliedE) now uses the recipe the quest already showed: 1M Component + Magenta Relay (Tier 6).
+- **Transmutation Interface** moved to Tier 8: Yellow EMC Links, Condensers MK2 and an EMC Singularity Core.
+- **EMC Research Station:** crafted with Mobius Fuel instead of Alchemical Coal. Research prices were redone: tier cores cost more, and parts that could be bought, crafted and burned for free profit are worth less. Antimatter Cell and Exotic Matter now need Upgrade MK IV. Solar Lens Mk I and Mk II can be researched two tiers later.
+- **Time in a Bottle, Watch of Flowing Time and Time Wands no longer speed up EMC generators.** Everything else still works.
+- The Matter Upgrader has no recipe, because it would skip the lenses.
+- The Project Expansion Pillar Core uses a Green Collector and Relay instead of Yellow.
+- Stellar Alloy, Prescient Crystal and Ender Crystal are worth less EMC: they were worth up to 3.5x their ingredients.
+
+### Fixed
+- **Void Lens was free:** its 2.6B FE cost was above what Extended Crafting supports and turned negative, so it finished instantly with no energy. It now costs 2.1B FE.
+- **The Ultimate Ingot had no recipe:** Extended Crafting ships the ingot without one, which blocked the Extended Crafting Pillar Core and everything after it. It is now crafted on the Ultimate Table (9x9) from 1 **Ultimate Singularity** (one of every singularity), 8 Crystaltine Ingots and 16 Black Iron Slates. The Compressor and The Ultimate Ingot quests are no longer optional. (Community report.)
+- **Quests said Superheated Sodium only comes from a Fission Reactor:** the Thermonuclear Alloy and Fission Reactor quests told Extreme Reactors players they had to build a Mekanism Fission Reactor anyway. They don't: the **Liquid Heater** (Mekanism Gizmo, in the **Mekanism: More Machines & Gizmos** chapter) heats Sodium into Superheated Sodium with FE only. Its recipe needs a **Nuclear Core**, which both reactor routes can make. The Thermonuclear Alloy, Fission Reactor and Liquid Heater quests now say so. (Community report.)
+- **Ender IO conduits forgotten by the Transmutation Table after relogging:** TeamProjectE Reborn could not save items whose type is stored as a registry reference, such as Ender IO conduits and enchanted items, and dropped them silently. They looked learned until the world was closed. They are now saved correctly. Conduits lost before this update were never written to the save, so they need to be learned one more time. (Community report.)
+- **The Tesseract (Re:Avaritia) had no recipe:** it is now crafted on the Extreme Crafting Table (9x9) from Neutronium Ingots, Crystal Matrix Ingots, Ender Pearls and 1 Infinity Ingot, so the Infinity Chest & Tesseract quest can be completed.
+- **XP Obelisk, Experience Rod, XP Vacuum and Void Vial were locked until Tier 7:** they need a Suspicious Seed, which only came from burning Bedrock. It now also drops from sieving **Dust** with an Iron Mesh or better.
+- **The Magmator did not accept Fire Water:** it now burns it for 80,000 FE per bucket, as the quest says.
+- **Quests that open before their items are craftable now show the tier:** ECO Crafting System, Large Working Station, Chemixer, Exotic Furnaces, PackagedExCrafting, Echoing Budding and Avaritia Panels.
+- **Server crash when clicking Back in AE2's crafting confirmation screen (AppliedE + Neo ECO AE Extension):** `AppliedE 1.0.8-beta` leaves `output == null` on tier-conversion `TransmutationPattern` instances and calls `pattern.output.equals(this.output)` without a null-check in `TransmutationPattern.equals`. Combined with `Neo ECO AE Extension 21.3.2` (`ECOProviderStateSnapshot`), pressing *Back* on `CraftConfirmMenu` triggered repeated `NullPointerException`s and crashed the server tick loop. Worked around in PSG Core 0.0.6 (`TransmutationPatternEqualsFixMixin`, `require = 0`). *(Community report.)*
+
+### Mods
+- Updated: PSG Core 0.0.6
