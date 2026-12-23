@@ -1,0 +1,62 @@
+> **Updating from 0.0.12-beta (Existing Worlds):**
+> - **Make a backup of your world before updating!**
+> - **Requires NeoForge 21.1.268.**
+> - **The pack no longer ends at Tier 8.** Infinity now comes after Tier 12. **Creative items and the Creation Core cannot be crafted for now:** they return with Tiers 13 to 16. Anything you already crafted stays with you.
+> - **Check your power.** Masterful Machinery machines now use the energy their recipes list (see *Fixed*).
+
+### New: Act II (Tiers 9 to 12)
+- **Tier 9, Isotopes:** NuclearCraft fission, or an antimatter route with no reactor. Burned-fuel isotopes also feed the Void Miner Mk IV, for materials that EMC cannot buy. The Convergence Matrix opens the tier and is not used up.
+- **Tier 10, Chaos:** the Chaotic set opens the Chaos Simulator Mk II, a new multiblock that needs 2B FE/t. Its cells are built in three phases (charge, stabilize, collapse).
+- **Tier 11, Particles:** build linear and ring accelerators. Bigger rings, better magnets and more beams mean faster Strange Matter. Beams can also make Exotic Matter, Awakened Draconium and Antimatter.
+- **Tier 12, Stellar Plant:** the Stellar Forge, a new 9x9x6 multiblock, grows a star from young star to red giant to Stellar Core, and leads to the **Act II Seal**. Keep one Stellar Core inside and the forge mass-produces Neutron Ingots, Awakened Draconium and Antimatter.
+- **To be continued:** the story does not end at Tier 12. Tiers 13 to 16 come in future updates.
+- **123 new quests:** a chapter for each new tier, a full NuclearCraft chapter (machines, reactors, particles, radiation) and one for compact Mekanism.
+
+### New: power plants
+Three new multiblocks, made for machines that eat billions of FE/t:
+- **Annihilation Reactor (Tier 10):** 1B FE/t from Antimatter Pellets and Cobblestone.
+- **Black Hole Reactor (Tiers 10 and 12):** Mk I makes 2B FE/t and Mk II makes 4B, from Isotope Bundles. Quark Plasma doubles both.
+- **Captive Star (Tier 12):** a small sun that makes 16B FE/t.
+
+### Changed recipes
+- **Infinity Catalyst** needs a Genesis Spark, made with the Act II Seal (which you keep). Everything made of Infinity moves with it.
+- **Chaotic Core** and **Draconic Reactor Core** need an Isotope Lattice (Tier 9).
+- **Power Pot Speed and Output upgrades** now need an Exotic Alloy Ingot (Tier 6). A single upgraded pot earned far more EMC than Tier 5 is meant to give.
+- **Botany and Power Pots** can no longer be sped up by the Watch of Flowing Time, Time in a Bottle or Time Wand, for the same reason.
+- **Lower EMC for some items:** AE2 Singularity, Entro Ingot, Blutonium, Ludicrite and Void Sediment were worth much more than they cost to make, which gave free EMC in a loop.
+- **Neutronium Solar Panel** uses Draconic panels only, so it stays in Tier 8.
+- **Automatic Advanced Table (5x5)** and its PackagedExCrafting crafter use Automation Cores (Tier 4) instead of Crystaltine, which needed the 7x7 table. (Community suggestion.)
+- **Explorer's Compass** uses String instead of Cobwebs. (Community suggestion.)
+- **Tier 8 loot boxes** no longer give Infinity, Chaotic Cores or Creative Alloy as common loot.
+
+### Added
+- **Multibuilder Tool:** builds a whole multiblock in one click from the blocks you carry in it. It covers all of the pack's custom multiblocks, plus the Mekanism, Extreme Reactors and NuclearCraft ones.
+- **Waystones:** place waystones at your bases and teleport between them, including with scrolls and the Warp Stone.
+- **Light Overlay:** press a key (F7 by default) to see where mobs can spawn.
+- **Lithium Seeds (Mystical Agriculture, Imperium tier):** 8 Lithium Essence make 4 Lithium Dust, an alternative to brine. (Community suggestion.)
+- **Trip to the End (Tier 3 quest):** explains how to reach the End with the End Cake, and how to come back.
+
+### New: Compact Mekanism
+- **Compact machines:** one-block Evaporation (Tier 3), Boiler (Tier 4), Fission and Turbine (Tier 6), Fusion and SPS (Tier 7). Each comes one tier after the full structure.
+- **Compressed Wind Generators:** up to 102M FE/t with no fuel. Overpowered on purpose, with very expensive recipes from Tier 2 to Tier 8.
+- **Compact Production Line (Tier 4):** a whole Mekanism production chain inside one block. It still needs the real machines.
+
+### Faster machines
+- **Quantum Compressor:** 20x faster for the same total energy. A Compressed EMC Singularity takes about 50 seconds instead of 17 minutes. (Community suggestion.)
+- **EMC Research Station:** every tier can use 10x more FE/t, so research finishes up to 10x sooner if your power keeps up. The total cost is the same. (Community suggestion.)
+- **Porcelain Crucible:** holds 10x more material and 5x more lava, and pipes can insert several items at once. Heat sources above 1,000 now make a difference. (Community suggestion.)
+
+### Fixed
+- **EMC duplication in teams:** transferring team ownership and then leaving no longer copies the team's EMC.
+- **Crash in the Package Recipe Encoder (PackagedAuto):** changing the recipe type could crash the game. (Community report.)
+- **More settings reset on every update:** the Draconic Evolution HUD position and the Entity Culling, ImmediatelyFast, AsyncParticles and BadOptimizations settings now stay as you left them. (Community report.)
+- **SFM and AE2 configs reset on every update:** the pack no longer replaces `sfm-server.toml` and `ae2-common.toml`, so your changes stay. (Community report.)
+- **Large Mekanism machines slowed down or stopped with 25 or more Speed Upgrades:** the Large Solar Neutron Activator, Chemical Infuser, Electrolytic Separator, Pigment Mixer and Rotary Condensentrator now keep their top speed up to 64. (Community report.)
+- **Masterful Machinery machines used far less power than listed:** the Void Miner Mk IV took 100k FE/t instead of 10M. All of them now use the full amount every tick and pause if the network cannot keep up.
+- **Heavy Core** had no source, so no Mace could be made. It is now crafted from 8 Iron Blocks and 1 Netherite Ingot.
+- **Quests from Tier 1 to 8** now list the right parts for several recipes (such as the EMC Resonator Core and the Rift Core) and follow the real crafting order.
+- **Fissile Fuel Chain quest:** now lists the missing first step: enrich Uranium Ingots into Yellow Cake Uranium, which is what the Chemical Oxidizer accepts. (Community report.)
+
+### Mods
+- Added: NuclearCraft: Neoteric, Nuclear Radiation, Compact Mekanism Machines, Compact Mekanism Machines Plus, Mekanism: Compact Production Line, Multibuilder Tool, Waystones 21.1.48, Light Overlay 12.0.0
+- Updated: PSG Core 0.0.7, Re:Avaritia 1.4.6.r2, CodeChicken Lib 4.6.1.537, ModernFix 5.29.0, FTB Ultimine 2101.1.17
