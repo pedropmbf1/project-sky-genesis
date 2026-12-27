@@ -1,0 +1,9 @@
+> **Updating from 0.1.1-beta (Existing Worlds):**
+> - **Make a backup of your world before updating!**
+> - If your world crashed on load in 0.1.1-beta, this update fixes it. Your EMC research is kept.
+
+### Fixed
+- **Crash when loading a world:** worlds where something was already researched in the EMC Research Station load again. (Community report.)
+
+### Mods
+- Updated: PSG Core 0.0.10
