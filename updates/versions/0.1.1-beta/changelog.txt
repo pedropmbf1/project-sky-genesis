@@ -1,0 +1,37 @@
+> **Updating from 0.1.0-beta (Existing Worlds):**
+> - **Make a backup of your world before updating!**
+> - **Check your power.** Masterful Machinery machines now really use the energy their recipes list (see *Fixed*).
+
+### Added
+- **Machine effects:** the Void Miner, Exotic Condenser, Chaos Simulators, EMC Singularity Reactor, Solar Forge, Stellar Forge and Aquifer Pump now have light beams, lightning, water and particles while they work. The three Act II power plants got new ones too.
+- **Dark Utilities:** new mod with vector plates, mob filters and other plates for farms. Its items have EMC.
+- **Antimatter without Mekanism fission:** the Chemical Oxidizer turns 1 Blutonium into 2,000 mB of Nuclear Waste, so the Extreme Reactors route can now make the Stabilized Antimatter Cell. (Community suggestion.)
+
+### EMC made friendlier
+- **Over 700 more items have EMC:** if everything used to make an item has EMC, the item has it too, even when it comes from machines (Ender IO, Industrial Foregoing, Just Dire Things, AE2 add-ons and more).
+- **EMC Research Station:** researching an item now also gives EMC to what is crafted from it. For example, the Nuclear Core unlocks the Energy Condenser.
+- **Time in a Bottle, Watch of Flowing Time and Time Wands** speed up Collectors, Power Flowers and pots again.
+- **Solar Lenses:** only Collectors need them now, not Relays or EMC Links. The Mk I recipe makes 16 lenses instead of 4.
+- **Power Pot Speed Upgrade** no longer needs an Exotic Alloy Ingot. The Output Upgrade still does.
+- **EMC Module** (AppliedE) uses a Magenta Collector instead of a Magenta Relay.
+
+### Changed
+- **Polonium and Plutonium Pellets** are worth less EMC (10,240 each), because they could be made and sold for free EMC in a loop.
+- **NuclearCraft Manufactory** no longer turns 1 Netherite Scrap into 2 Netherite Dust, another free EMC loop.
+
+### Fixed
+- **0.1.0-beta shipped with an old PSG Core:** some changes from its changelog never reached you. They work now:
+  - Transferring team ownership and then leaving no longer copies the team's EMC.
+  - Masterful Machinery machines use the full energy listed, and pause if the network cannot keep up.
+  - Large Mekanism machines no longer slow down or stop with 25 or more Speed Upgrades. (Community report.)
+  - The EMC Research Station can use 10x more FE/t, and the Porcelain Crucible holds more and accepts several items at once.
+  - Lithium Seeds grow in Botany Pots.
+- **Mystical Agriculture Pillar Core:** the Infusion Altar now accepts the Grade 10 seed, so it can be crafted. (Community report.)
+- **Settings reset on every update:** the pack no longer includes its own copies of your Jade, AE2, SFM, Draconic HUD and performance mod settings.
+- **Snowballs without AE2:** the Chemical Crystallizer recipe now uses Water Vapor (Water in a Rotary Condensentrator) instead of Steam, so it works early as intended. (Community report.)
+- **Compact Mekanism machines:** viewing the details of a Fission Reactor, Industrial Turbine or Thermal Evaporation item that still has liquid inside no longer crashes the game. (Community report.)
+- **Hardcore Mode:** quest loot box rewards no longer give items. Items you already received stay with you. (Community report.)
+
+### Mods
+- Added: Dark Utilities 21.1.1
+- Updated: PSG Core 0.0.9, NuclearCraft: Neoteric 1.3.17, Nuclear Radiation 1.0.27, Masterful Machinery Upgraded 0.22.0, Mekanism: Compact Production Line 1.2.1, Multibuilder Tool 1.1.34, Re:Avaritia 1.4.6.r3, Just Dyna Things 1.20.8-hotfix1, Entangled 1.4.1, Sophisticated Core 1.5.54, Sophisticated Backpacks 3.26.28, Sophisticated Storage 1.6.32, Fusion 1.3.20, HammerLib 21.1.45, SuperMartijn642's Core Lib 1.1.30, ModernFix 5.29.2, Almost Unified 1.5.1, McJtyLib 9.0.24, LDLib 2.2.53
